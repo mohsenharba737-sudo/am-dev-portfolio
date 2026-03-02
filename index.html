@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AM DEV | Portfolio</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/png" href="https://imgur.com/7pk86Tm.png" />
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="logo-area">
+            <img src="https://imgur.com/7pk86Tm.png" class="logo" />
+            <div class="brand-text">
+                <h1 class="site-title">AM DEV</h1>
+                <p class="site-subtitle" data-i18n="tagline">Web & App Development</p>
+            </div>
+        </div>
+
+        <!-- Language Switcher -->
+        <div class="lang-switcher">
+            <button id="lang-toggle" class="lang-toggle">🌐 <span id="current-lang-label">EN</span></button>
+            <div id="lang-menu" class="lang-menu">
+                <button class="lang-option" data-lang="ar">🇸🇾 العربية</button>
+                <button class="lang-option" data-lang="en">🇬🇧 English</button>
+                <button class="lang-option" data-lang="fr">🇫🇷 Français</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2 class="hero-title" data-i18n="hero_title">I build modern web & mobile experiences 🚀</h2>
+            <p class="hero-subtitle" data-i18n="hero_subtitle">
+                Hi, I'm Ali Mannoun, a web & app developer turning ideas into real digital products.
+            </p>
+
+            <div class="hero-cta">
+                <a href="#services" class="btn primary" data-i18n="hero_cta_services">View Services 💼</a>
+                <a href="#contact" class="btn secondary" data-i18n="hero_cta_contact">Contact Me ✉️</a>
+            </div>
+        </div>
+
+        <div class="hero-image">
+            <img src="https://imgur.com/Vo5Ey71.png" />
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+        <div class="section-header">
+            <h3 data-i18n="about_title">About Me 👨‍💻</h3>
+            <p data-i18n="about_subtitle">A passionate developer focused on clean code and great UX.</p>
+        </div>
+
+        <div class="about-body">
+            <div class="about-text">
+                <p data-i18n="about_p1">My name is Ali Mannoun. I specialize in web and mobile app development.</p>
+                <p data-i18n="about_p2">I build websites, online stores, and applications that are fast and modern.</p>
+                <p data-i18n="about_p3">My goal is to turn your vision into a beautiful digital product.</p>
+            </div>
+
+            <div class="about-image">
+                <img src="https://imgur.com/sY24hLw.png" />
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio -->
+    <section class="section" id="portfolio">
+        <div class="section-header">
+            <h3 data-i18n="portfolio_title">My Projects 🧩</h3>
+            <p data-i18n="portfolio_subtitle">Real applications built using modern web technologies.</p>
+        </div>
+
+        <div class="cards-grid">
+
+            <!-- Expense Tracker -->
+            <article class="card">
+                <img src="https://mohsenharba737-sudo.github.io/expense-tracker/assets/preview.png" class="project-img">
+                <h4 data-i18n="project_expense_title">Expense Tracker 💰</h4>
+                <p data-i18n="project_expense_desc">Track your daily expenses easily.</p>
+                <a href="https://mohsenharba737-sudo.github.io/expense-tracker/" target="_blank" class="btn primary" data-i18n="project_visit_btn">Visit Project 🔗</a>
+            </article>
+
+            <!-- Notes App -->
+            <article class="card">
+                <img src="https://mohsenharba737-sudo.github.io/notes-app/assets/preview.png" class="project-img">
+                <h4 data-i18n="project_notes_title">Notes App 📝</h4>
+                <p data-i18n="project_notes_desc">Create and save notes instantly.</p>
+                <a href="https://mohsenharba737-sudo.github.io/notes-app/" target="_blank" class="btn primary" data-i18n="project_visit_btn">Visit Project 🔗</a>
+            </article>
+
+            <!-- Todo App -->
+            <article class="card">
+                <img src="https://mohsenharba737-sudo.github.io/todo-app/assets/preview.png" class="project-img">
+                <h4 data-i18n="project_todo_title">Todo App ✅</h4>
+                <p data-i18n="project_todo_desc">Organize your tasks efficiently.</p>
+                <a href="https://mohsenharba737-sudo.github.io/todo-app/" target="_blank" class="btn primary" data-i18n="project_visit_btn">Visit Project 🔗</a>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section class="section" id="services">
+        <div class="section-header">
+            <h3 data-i18n="services_title">Services 💼</h3>
+            <p data-i18n="services_subtitle">Professional development services tailored to your needs.</p>
+        </div>
+
+        <div class="cards-grid">
+            <article class="card"><h4 data-i18n="service_web_design_title">Website Design 🌐</h4><p data-i18n="service_web_design_desc">Modern and responsive website design.</p></article>
+            <article class="card"><h4 data-i18n="service_web_dev_title">Web Development ⚙️</h4><p data-i18n="service_web_dev_desc">Full-stack web applications.</p></article>
+            <article class="card"><h4 data-i18n="service_mobile_title">Mobile Apps 📱</h4><p data-i18n="service_mobile_desc">Cross-platform mobile applications.</p></article>
+            <article class="card"><h4 data-i18n="service_ecommerce_title">E-commerce 🛒</h4><p data-i18n="service_ecommerce_desc">Online stores with payment integration.</p></article>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+        <div class="section-header">
+            <h3 data-i18n="contact_title">Contact 📬</h3>
+            <p data-i18n="contact_subtitle">Let's build something great together.</p>
+        </div>
+
+        <div class="contact-info">
+            <p><strong data-i18n="contact_name_label">Name:</strong> Ali Mannoun</p>
+            <p><strong data-i18n="contact_email_label">Email:</strong> <a href="mailto:mohsenharba737@gmail.com">mohsenharba737@gmail.com</a></p>
+            <p><strong data-i18n="contact_phone_label">Phone:</strong> <a href="tel:+963935365964">+963935365964</a></p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>© <span id="year"></span> AM DEV</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
