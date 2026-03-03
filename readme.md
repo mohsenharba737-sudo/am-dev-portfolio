@@ -14,6 +14,12 @@ Easy to navigate
 It includes sections for:
 About Me, Services, Projects, Tech Stack, Languages, and Contact Information.
 
+
+**direct link**
+ https://mohsenharba737-sudo.github.io/am-dev-portfolio
+
+
+
 🧩 Live Projects
 Here are some of the real applications I built:
 
@@ -79,6 +85,13 @@ AM DEV — بورتفوليو تطوير مواقع وتطبيقات
 ويحتوي على أقسام:
 من أنا، الخدمات، المشاريع، التقنيات، اللغات، والتواصل.
 
+
+**رابط مباشر**
+ https://mohsenharba737-sudo.github.io/am-dev-portfolio
+
+
+
+
 🧩 المشاريع الحقيقية
 بعض التطبيقات التي قمت ببنائها:
 
@@ -119,5 +132,6 @@ GitHub Pages للاستضافة
 البريد: mohsenharba737@gmail.com
 
 الهاتف: ‎+963 935 365 964
+
 
 يسعدني التواصل للعمل الحر أو التعاون في مشاريع جديدة.
